@@ -108,7 +108,9 @@ public class Board
 	}
 
 	// Gör en riktig kopia av brädet.
-	// Det är en riktig kopia med en egen array. När LineCompletion provar ett drag på kopian påverkas därför inte det riktiga brädet.
+	// Det är en riktig kopia med en egen array. 
+	// När LineCompletion provar ett drag på kopian,
+	// påverkas därför inte det riktiga brädet.
 	public Board Copy()
 	{
 		Board copy = new Board(size);
