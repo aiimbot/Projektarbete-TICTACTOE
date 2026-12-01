@@ -12,11 +12,13 @@ public class ComputerPlayer : IPlayer
         foreach (IStrategy strategy in strategies)
         {
             // FALL #2:
-            // VAD: Subtypspolymorfism och beroendeinjektion via
-            // IStrategy.
+
+            // VAD: Subtypspolymorfism och beroendeinjektion genom IStrategy.
+
             // HUR: LineCompletion provar varje drag på en kopia av
             // brädet och RandomChoice slumpar. Strategierna injiceras
             // som en lista i konstruktorn och provas i ordning.
+            
             // VARFÖR: Svårighetsgraden bestäms av vilken lista som
             // skickas in. Lätt, medel och svår är samma klass med
             // olika strategier, och nya strategier kan läggas till
