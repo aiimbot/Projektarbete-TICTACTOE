@@ -5,8 +5,6 @@ public class Game
     private readonly Display display;
     private readonly TurnOrder turnorder;
 
-    // Beroendeinjektion: regelset och spelare injiceras, så nya lägen
-    // och motståndare kan läggas till utan att ändra Game
     public Game(Board board, Ruleset rules, Display display,
         TurnOrder turnorder)
     {
@@ -16,8 +14,6 @@ public class Game
         this.turnorder = turnorder;
     }
 
-    // Beroendeinjektion: regelset och turordning injiceras, så nya
-    // lägen och spelare kan läggas till utan att ändra Game
     public void Play()
     {
         Mark mark;

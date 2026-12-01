@@ -6,7 +6,6 @@ public class RandomChoice : IStrategy
         this.random = random;
     }
 
-    // Subtypspolymorfism: slumpar ett av de giltiga dragen
     public int? FindMove(Board board, List<int> validMoves)
     {
         return validMoves[random.Next(validMoves.Count)];
